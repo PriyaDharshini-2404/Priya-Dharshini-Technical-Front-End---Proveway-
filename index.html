@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive BOGO Boxes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@500&family=Fredoka:wght@500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="main-container">
+    <div class="offer-card">
+      <div class="offer-title">YAY! It's BOGO</div>
+      <form id="bogo-form">
+        <!-- Box 1 -->
+        <div class="bogo-box expanded" data-box="1">
+          <label class="bogo-radio">
+            <input type="radio" name="unit" checked>
+            <div class="bogo-radio-row">
+             <span class="bogo-unit">1 Unit </span>
+             <span class="bogo-badge">10% Off </span>
+             <span class="bogo-price">$10.00 USD</span>             
+             <span class="bogo-old-price">$24.00 USD</span>            
+            </div>
+          </label>
+          <div class="bogo-desc">Standard Price</div>
+          <div class="bogo-options">
+            <div class="bogo-row">
+              <span>#1</span>
+              <select class="bogo-size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="bogo-color">
+                <option>Colour</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Pink</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <!-- Box 2 -->
+        <div class="bogo-box" data-box="2">
+          <label class="bogo-radio">
+            <input type="radio" name="unit">
+            <div class="bogo-radio-row">
+            <span class="bogo-unit"> 2 Unit </span>
+            <span class="bogo-badge badge-popular"> 20% Off </span>
+            <span class="bogo-price"> $18.00 USD </span>
+            <span class="bogo-old-price"> $24.00 USD </span>
+            <span class="bogo-popular">MOST POPULAR</span>
+            </div>
+          </label>
+          <div class="bogo-options">
+            <div class="bogo-row">
+              <span>#1</span>
+              <select class="bogo-size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="bogo-color">
+                <option>Black</option>
+                <option>White</option>
+                <option>Pink</option>
+              </select>
+            </div>
+            <div class="bogo-row">
+              <span>#2</span>
+              <select class="bogo-size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="bogo-color">
+                <option>Colour</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Pink</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <!-- Box 3 -->
+        <div class="bogo-box" data-box="3">
+          <label class="bogo-radio">
+            <input type="radio" name="unit">
+            <div class="bogo-radio-row">
+            <span class="bogo-unit"> 3 Unit </span>
+            <span class="bogo-badge badge-big">30% Off</span>
+            <span class="bogo-price">$24.00 USD</span>
+            <span class="bogo-old-price">$24.00 USD</span>
+            </div>
+          </label>
+          <div class="bogo-options">
+            <div class="bogo-row">
+              <span>#1</span>
+              <select class="bogo-size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="bogo-color">
+                <option>Colour</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Pink</option>
+              </select>
+            </div>
+            <div class="bogo-row">
+              <span>#2</span>
+              <select class="bogo-size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="bogo-color">
+                <option>Colour</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Pink</option>
+              </select>
+            </div>
+            <div class="bogo-row">
+              <span>#3</span>
+              <select class="bogo-size">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="bogo-color">
+                <option>Colour</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Pink</option>
+              </select>
+            </div>
+          </div>
+        </div>
+</form>
+
+        <div class="bogo-footer">
+          <span class="bogo-delivery">Free Delivery</span>
+          <span class="bogo-total">Total : $18.00 USD</span>
+        </div>
+        <button type="button" class="bogo-add" id="add-to-cart-btn">+ Add to Cart</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <div class="toast-content">
+      <span class="toast-icon">✓</span>
+      <span class="toast-message">Item added to Cart</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.7.3/lottie.min.js"></script>
+
+</body>
+</html>
